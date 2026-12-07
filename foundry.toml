@@ -1,0 +1,17 @@
+# The exact compiler settings of the deployed build (solc 0.8.26, via-IR, 200 runs, cancun, no metadata hash).
+[profile.default]
+src = "src"
+out = "out"
+libs = ["lib"]
+solc_version = "0.8.26"
+evm_version = "cancun"
+optimizer = true
+optimizer_runs = 200
+via_ir = true
+bytecode_hash = "none"
+remappings = [
+    "@uniswap/v4-core/=lib/v4-core/",
+    "solmate/=lib/v4-core/lib/solmate/",
+    "@openzeppelin/contracts/=lib/v4-core/lib/openzeppelin-contracts/contracts/",
+    "oz-uniswap-hooks/=lib/oz-uniswap-hooks/",
+]
